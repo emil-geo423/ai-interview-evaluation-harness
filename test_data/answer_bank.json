@@ -1,0 +1,190 @@
+{
+  "data-analyst": {
+  "1": {
+    "perfect": "B",
+    "wrong_but_well_written": "A",
+    "correct_but_poorly_written": "B",
+    "irrelevant": "D",
+    "difficulty_mismatch": "C"
+  },
+  "2": {
+    "perfect": "B",
+    "wrong_but_well_written": "A",
+    "correct_but_poorly_written": "B",
+    "irrelevant": "D",
+    "difficulty_mismatch": "C"
+  },
+  "3": {
+    "perfect": "In a previous project, I worked with a customer transaction dataset containing several million records collected from multiple systems. I used SQL and Python (Pandas) to identify missing values, remove duplicate records, standardize formats, and validate data consistency. One major challenge was inconsistent date formats and incomplete customer information across sources. I implemented validation checks, created data quality rules, and collaborated with stakeholders to resolve data issues. The cleaned dataset significantly improved reporting accuracy and reduced downstream analysis errors.",
+    "wrong_but_well_written": "When working with large datasets, I generally avoid extensive preprocessing because modern analytics platforms are designed to handle imperfect data automatically. Spending too much time on cleaning often delays analysis without delivering meaningful business value. Instead, I focus on generating insights quickly and allow minor data inconsistencies to be addressed later if necessary.",
+    "correct_but_poorly_written": "Used SQL and Python. Removed duplicates, fixed missing values, standardized columns and checked data quality. Dataset became cleaner and easier to analyze.",
+    "irrelevant": "Dashboard watermelon database bicycle cloud sandwich histogram.",
+    "difficulty_mismatch": "I cleaned the data by removing errors and making it ready for analysis."
+  },
+  "4": {
+    "perfect": "My process begins with understanding the business objective and defining the metrics that matter. I perform exploratory data analysis using SQL, Python, and visualization tools to identify trends, anomalies, and relationships. Once patterns are identified, I validate them by checking data quality, comparing results across different segments, and confirming consistency over time. I also review findings with stakeholders and use statistical techniques where appropriate to ensure the insights are reliable before presenting recommendations.",
+    "wrong_but_well_written": "The best way to identify patterns is to focus primarily on visual trends and intuition. If a chart appears to show a relationship, extensive validation is often unnecessary because stakeholders are more interested in actionable insights than statistical certainty. This approach allows analysts to move faster and avoid spending excessive time on verification.",
+    "correct_but_poorly_written": "Check data, find trends using charts and SQL, validate results with other data and share findings.",
+    "irrelevant": "Pattern rocket cucumber spreadsheet thunder waterfall laptop.",
+    "difficulty_mismatch": "I look at the data and identify trends before sharing insights."
+  },
+  "5": {
+    "perfect": "In one project, I analyzed customer retention trends and discovered that a specific customer segment had significantly higher churn rates. Since the audience was primarily business stakeholders, I avoided technical terminology and focused on business impact. I used simple dashboards, clear visualizations, and concise summaries to explain the findings. I highlighted the key drivers behind churn and provided actionable recommendations. As a result, stakeholders quickly understood the issue and implemented targeted retention initiatives.",
+    "wrong_but_well_written": "When presenting data insights, I believe it is important to preserve the technical depth of the analysis so that stakeholders can fully appreciate the complexity of the work. I typically include detailed statistical explanations, technical methodologies, and comprehensive datasets in presentations, even for non-technical audiences, to ensure transparency and completeness.",
+    "correct_but_poorly_written": "Presented findings using charts and simple language. Stakeholders understood insights and took action.",
+    "irrelevant": "Power BI banana retention keyboard rainbow scatterplot bicycle.",
+    "difficulty_mismatch": "I explained the results clearly and used visuals to help people understand."
+  }
+},
+  "hr-executive": {
+  "1": {
+    "perfect": "B",
+    "wrong_but_well_written": "D",
+    "correct_but_poorly_written": "B",
+    "irrelevant": "A",
+    "difficulty_mismatch": "C"
+  },
+  "2": {
+    "perfect": "C",
+    "wrong_but_well_written": "A",
+    "correct_but_poorly_written": "C",
+    "irrelevant": "D",
+    "difficulty_mismatch": "B"
+  },
+  "3": {
+    "perfect": "A junior HR team member was struggling with employee onboarding and maintaining accurate HR records. I first identified the specific areas where they needed support and then provided structured guidance, process documentation, and hands-on training. I scheduled regular check-ins to review their progress, answer questions, and provide constructive feedback. Over time, their confidence and accuracy improved significantly, and I learned that consistent coaching and open communication are key to developing strong HR professionals.",
+    "wrong_but_well_written": "When mentoring junior employees, I believe the most effective approach is to minimize supervision and allow them to independently discover solutions. Frequent guidance can sometimes reduce creativity and make employees overly dependent on senior staff. By providing only high-level direction, organizations encourage self-sufficiency and faster professional growth.",
+    "correct_but_poorly_written": "Junior HR member needed help. I trained them on processes and checked work regularly. They improved and became more confident.",
+    "irrelevant": "Recruitment bicycle handbook waterfall attendance sandwich payroll ladder.",
+    "difficulty_mismatch": "I helped a junior HR employee learn their tasks and they improved over time."
+  },
+  "4": {
+    "perfect": "My first step would be to gather facts and understand the root cause of the issue through discussions, data analysis, and stakeholder input. For employee conflict, I would speak with each party separately, maintain confidentiality, and ensure everyone has an opportunity to be heard. For high turnover, I would review exit feedback, engagement data, and workplace practices to identify patterns. After identifying the cause, I would develop an action plan, communicate clearly with stakeholders, monitor outcomes, and make adjustments as needed to achieve a fair and sustainable resolution.",
+    "wrong_but_well_written": "When handling complex HR issues, it is usually best to resolve matters quickly by relying on management judgment rather than spending significant time gathering information from multiple sources. Delayed decisions can create uncertainty, so prioritizing efficiency over detailed investigation often produces the best organizational outcomes.",
+    "correct_but_poorly_written": "Understand issue, speak with people involved, find root cause, create solution and follow up.",
+    "irrelevant": "Conflict keyboard attendance rainbow handbook printer employee volcano.",
+    "difficulty_mismatch": "I would investigate the issue and try to solve it fairly."
+  },
+  "5": {
+    "perfect": "For a multi-location organization, I would design a centralized HR system with modules for employee records, attendance, payroll, recruitment, performance management, leave management, and reporting. The system should provide role-based access controls, strong security measures, and self-service capabilities for employees and managers. To ensure scalability, I would use a modular architecture that supports future growth and integrations. User-friendliness would be achieved through intuitive workflows, clear navigation, mobile accessibility, and continuous feedback from end users during implementation.",
+    "wrong_but_well_written": "The most effective HR system is one that prioritizes administrative simplicity above all other considerations. Rather than supporting diverse business needs, the system should enforce identical processes across all locations regardless of local requirements. Standardization alone is usually sufficient to ensure long-term success, making scalability and user experience relatively minor concerns.",
+    "correct_but_poorly_written": "System should have employee data, payroll, attendance and performance modules. Security and easy use are important.",
+    "irrelevant": "Payroll watermelon employee telescope attendance sandwich recruitment bicycle.",
+    "difficulty_mismatch": "I would build an HR system with employee records and attendance tracking."
+  }
+},
+  "sales-executive": {
+  "1": {
+    "perfect": "B",
+    "wrong_but_well_written": "D",
+    "correct_but_poorly_written": "B",
+    "irrelevant": "A",
+    "difficulty_mismatch": "C"
+  },
+  "2": {
+    "perfect": "D",
+    "wrong_but_well_written": "A",
+    "correct_but_poorly_written": "D",
+    "irrelevant": "B",
+    "difficulty_mismatch": "C"
+  },
+  "3": {
+    "perfect": "A customer was frustrated because there had been delays in delivering a solution that had been promised during the sales process. I listened carefully to their concerns, acknowledged the issue, and worked with internal teams to understand the cause of the delay. I maintained regular communication with the customer, provided realistic timelines, and ensured that agreed actions were completed. The customer appreciated the transparency, remained with the company, and I learned that active listening and proactive communication are essential when managing difficult situations.",
+    "wrong_but_well_written": "When dealing with difficult customers, I believe the most effective strategy is to maintain a firm position and avoid spending too much time addressing complaints. Customers often become more demanding when given too much attention, so focusing on the sales objective rather than the issue itself helps maintain productivity and business performance.",
+    "correct_but_poorly_written": "Customer was unhappy. I listened, understood issue, communicated regularly and solved problem. Customer became satisfied.",
+    "irrelevant": "Customer banana pipeline rocket invoice sandwich forecast bicycle.",
+    "difficulty_mismatch": "I spoke with the customer, fixed the issue, and they were happy afterward."
+  },
+  "4": {
+    "perfect": "I use a structured follow-up process supported by a CRM system. Leads are prioritized based on factors such as qualification status, business potential, urgency, and likelihood of conversion. I schedule follow-up activities, maintain detailed notes, and ensure that every interaction adds value for the prospect. High-priority opportunities receive more frequent engagement, while lower-priority leads are nurtured through periodic communication. This approach helps maintain pipeline visibility and improves conversion rates.",
+    "wrong_but_well_written": "The most efficient way to manage sales opportunities is to focus almost exclusively on new leads rather than follow-up activities. Prospects who are genuinely interested will usually reach out on their own, making extensive follow-up unnecessary. This allows sales professionals to maximize outreach volume and reduce time spent on uncertain opportunities.",
+    "correct_but_poorly_written": "I use CRM, prioritize leads, follow up regularly and track opportunities until closure.",
+    "irrelevant": "Pipeline waterfall keyboard opportunity ladder umbrella customer printer.",
+    "difficulty_mismatch": "I follow up with leads and manage them based on importance."
+  },
+  "5": {
+    "perfect": "I stay organized by maintaining a structured schedule, using CRM tools to track opportunities, and prioritizing activities that directly contribute to revenue goals. One successful strategy I implemented involved segmenting prospects based on industry and tailoring sales conversations to their specific challenges. This resulted in higher engagement, improved conversion rates, and more efficient use of my time. Consistent planning, disciplined follow-up, and data-driven decision-making helped me achieve sales targets successfully.",
+    "wrong_but_well_written": "I believe the best way to achieve sales targets is to focus primarily on increasing the number of customer interactions, regardless of lead quality or readiness to buy. Time spent analyzing prospects or planning sales activities often reduces overall productivity, whereas high-volume outreach naturally produces better outcomes over time.",
+    "correct_but_poorly_written": "I use a schedule and CRM to stay organized. One strategy was targeting the right customers which improved sales.",
+    "irrelevant": "Revenue pineapple forecast helicopter notebook customer rainbow target.",
+    "difficulty_mismatch": "I stay organized and follow up with customers to meet my targets."
+  }
+},
+  "accountant":{
+  "1": {
+    "perfect": "B",
+    "wrong_but_well_written": "A",
+    "correct_but_poorly_written": "B",
+    "irrelevant": "D",
+    "difficulty_mismatch": "C"
+  },
+
+  "2": {
+    "perfect": "D",
+    "wrong_but_well_written": "A",
+    "correct_but_poorly_written": "D",
+    "irrelevant": "B",
+    "difficulty_mismatch": "C"
+  },
+
+  "3": {
+    "perfect": "A junior colleague on my team was struggling to understand account reconciliations and month-end closing procedures. I first assessed their knowledge gaps and then created a structured training plan with practical examples and documented workflows. We conducted regular review sessions, discussed common mistakes, and gradually increased the complexity of assigned tasks. Over time, their accuracy improved significantly, they became more confident in handling reconciliations independently, and the overall review effort required from senior team members was reduced.",    
+    "wrong_but_well_written": "When mentoring junior employees, I generally avoid providing detailed guidance because independent discovery leads to stronger long-term learning. Rather than reviewing their work or offering structured training, I encourage them to learn through trial and error. This approach minimizes management overhead and ensures that employees develop self-sufficiency without relying heavily on senior team members.",
+    "correct_but_poorly_written": "Junior accountant needed help. I explained reconciliations and showed process. Reviewed work regularly and answered questions. They improved and did work correctly later.",
+    "irrelevant": "Spreadsheet banana ledger rocket calculator waterfall keyboard audit.",
+    "difficulty_mismatch": "I helped a junior colleague learn accounting tasks and they got better with practice."
+  },
+
+  "4": {
+    "perfect": "When evaluating accounting software, I consider factors such as functionality, cost, scalability, integration capabilities, security, and user adoption. I would gather business requirements, compare available solutions, perform a cost-benefit analysis, and involve key stakeholders in the evaluation process. User adoption is especially important because even a technically strong solution can fail if employees struggle to use it effectively. The final decision should balance operational needs, long-term growth, and implementation risk.",
+    "wrong_but_well_written": "The best way to select accounting software is to prioritize the lowest-cost solution because accounting requirements are generally similar across organizations. Features, scalability, and user adoption are secondary concerns since employees can adapt to almost any system over time. By minimizing software costs, organizations maximize efficiency and reduce unnecessary investment.",
+    "correct_but_poorly_written": "Need to compare cost features security and users. Choose software that fits business and can grow.",
+    "irrelevant": "Cloud biscuit journal engine receipt triangle software ladder.",
+    "difficulty_mismatch": "I would compare software options and select the one that seems most suitable."
+  },
+"5": {
+    "perfect": "In a previous role, we discovered significant discrepancies between financial reports and underlying transaction records during a month-end close. I performed a detailed review of journal entries, traced transactions to source documents, and collaborated with other departments to identify the root cause. The issue was linked to inconsistent data imports from an external system. After correcting the entries and implementing additional validation checks, reporting accuracy improved and similar issues were prevented in future closing cycles.",
+    "wrong_but_well_written": "When dealing with complex accounting problems, I generally focus on accelerating reporting timelines rather than investigating every discrepancy in detail. Small inconsistencies often resolve themselves over time as more transactions are processed. This approach allows organizations to prioritize speed and operational efficiency over exhaustive analysis.",
+    "correct_but_poorly_written": "Found reporting issue. Checked entries and records. Fixed wrong data and added checks. Problem solved.",
+    "irrelevant": "Balance sheet rainbow stapler tunnel invoice potato keyboard.",
+    "difficulty_mismatch": "I found an accounting issue, reviewed the records, and corrected the mistake."
+  }
+},
+  "mechanical-maintenance-engineer": {
+  "1": {
+    "perfect": "B",
+    "wrong_but_well_written": "C",
+    "correct_but_poorly_written": "B",
+    "irrelevant": "A",
+    "difficulty_mismatch": "D"
+  },
+  "2": {
+    "perfect": "B",
+    "wrong_but_well_written": "A",
+    "correct_but_poorly_written": "B",
+    "irrelevant": "D",
+    "difficulty_mismatch": "C"
+  },
+  "3": {
+    "perfect": "While inspecting a production line conveyor system, I noticed abnormal vibration and overheating in a gearbox. I began by reviewing maintenance records, performing a visual inspection, and checking lubrication levels. After further analysis, I identified excessive bearing wear as the root cause. The damaged bearing was replaced, alignment was verified, and lubrication procedures were updated. The equipment returned to normal operation, and the experience reinforced the importance of systematic troubleshooting and preventive maintenance practices.",
+    "wrong_but_well_written": "When troubleshooting mechanical issues, I generally focus on restoring equipment operation as quickly as possible rather than spending significant time identifying root causes. In many industrial environments, production continuity is more important than detailed diagnostics, and recurring issues can often be addressed later if they become serious.",
+    "correct_but_poorly_written": "Machine had vibration issue. Checked machine, found worn bearing, replaced it and problem was solved.",
+    "irrelevant": "Gearbox pineapple ladder thunder valve notebook rainbow.",
+    "difficulty_mismatch": "I checked the equipment, found the issue, and repaired it."
+  },
+  "4": {
+    "perfect": "Maintenance planning is important because it helps reduce downtime, improve equipment reliability, and optimize resource utilization. I would prioritize tasks based on safety impact, production criticality, equipment condition, and likelihood of failure. When creating a maintenance schedule, I would consider manufacturer recommendations, historical failure data, available manpower, spare parts availability, and operational requirements. A structured maintenance plan ensures work is completed efficiently while minimizing disruption to operations.",
+    "wrong_but_well_written": "Maintenance schedules should primarily be based on convenience and workforce availability rather than equipment condition or business impact. Since most machinery is designed to operate reliably for long periods, extensive planning often adds administrative complexity without significantly improving performance.",
+    "correct_but_poorly_written": "Maintenance planning reduces downtime. Tasks are prioritized based on importance and machine condition.",
+    "irrelevant": "Schedule bicycle bearing waterfall helmet screwdriver cloud.",
+    "difficulty_mismatch": "Maintenance planning helps organize maintenance activities and improve operations."
+  },
+  "5": {
+    "perfect": "I would begin by collecting downtime data and identifying recurring failure patterns. A root cause analysis would be conducted to determine whether the issue is related to mechanical wear, operating conditions, maintenance practices, or component quality. Based on the findings, I would implement corrective actions such as replacing faulty parts, improving maintenance procedures, updating inspection schedules, and providing operator training if necessary. I would then monitor performance metrics to verify improvements. This approach helps reduce downtime, improve reliability, and extend equipment life.",
+    "wrong_but_well_written": "When equipment experiences frequent downtime, the most practical solution is often to increase repair frequency rather than invest time in detailed analysis. Attempting to identify underlying causes can delay production recovery, whereas responding quickly to each failure ensures operations continue with minimal interruption.",
+    "correct_but_poorly_written": "Check downtime records, find root cause, repair issue and improve maintenance schedule.",
+    "irrelevant": "Downtime mango gearbox telescope pipeline sandwich hammer.",
+    "difficulty_mismatch": "I would investigate the problem and make improvements to reduce downtime."
+  }
+}
+}
